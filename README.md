@@ -21,3 +21,11 @@ java -cp "Day 1" excersice04
 ```
 
 Replace `excersice04` with the class name of another exercise to run it.
+
+For a class that declares a package, compile it from the repository root and
+run it using its fully qualified class name:
+
+```sh
+javac path/to/ClassName.java
+java -cp . packageName.ClassName
+```
